@@ -12,4 +12,5 @@ CREATE TABLE customers (
     City varchar(255),
 	PostalCode varchar(255),
     Country varchar(255)
-);```
+);
+```
