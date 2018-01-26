@@ -1,5 +1,5 @@
 * Download and install SQL
-* Run this script
+* Run these scripts
 
 `CREATE DATABASE customer_db;`
 
